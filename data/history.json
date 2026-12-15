@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:53:24.004387+00:00",
+  "generated_at": "2026-12-15T00:32:25.443740+00:00",
   "institutions": {
     "nusenda": {
       "name": "Nusenda Credit Union",
@@ -1274,7 +1274,7 @@
         }
       ],
       "warnings": [
-        "[Enterprise Bank & Trust (New Mexico)] Credit card page states rate information is accurate as of 12/16/2022 -- that's 3 year(s) old. Card terms have not been independently reconfirmed since then; verify they're still accurate."
+        "[Enterprise Bank & Trust (New Mexico)] Credit card page states rate information is accurate as of 12/16/2022 -- that's 4 year(s) old. Card terms have not been independently reconfirmed since then; verify they're still accurate."
       ]
     },
     "enterprise_bank_foreign_transaction": {
